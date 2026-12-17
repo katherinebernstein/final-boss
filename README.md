@@ -2,9 +2,9 @@
 
 **[Play Final Boss](https://katherinebernstein.github.io/final-boss/)**
 
-You are the Dread Sovereign. Sir Rowan is five minutes away. Neil has brought tea.
+You are the Dread Sovereign. Sir Rowan is on his way.
 
-Spend those five minutes picking a weapon, rehearsing your entrance, or arranging an unfortunate accident on the welcome mat.
+You have five minutes to prepare for the fight. Choose your weapon, try out a curse, and rehearse your entrance. Neil will see to the tea.
 
 - Use **WASD** or the **arrow keys** to walk. Drag to look around, then click a station.
 - Press **3** for practice, **M** for Rowan’s route or **?** for controls.
